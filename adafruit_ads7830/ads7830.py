@@ -102,7 +102,7 @@ class ADS7830:
         if channel > 7:
             raise ValueError("Invalid channel: must be 0-7")
         if self.differential_mode:
-            command_byte = self._DIFF_CHANNEL_SELECTION[channel // 2]
+            command_byte = self._DIFF_CHANNEL_SELECTION[channel]
         else:
             command_byte = self._CHANNEL_SELECTION[channel]
         command_byte <<= 4
